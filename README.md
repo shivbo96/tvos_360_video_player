@@ -104,4 +104,4 @@ flutter run
 
 ## License
 
-MIT License — Copyright © 2024 [Shivam Mishra](https://github.com/shivbo96)
+MIT License — Copyright © 2026 [Shivam Mishra](https://github.com/shivbo96)
