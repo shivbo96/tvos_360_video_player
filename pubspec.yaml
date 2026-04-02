@@ -1,7 +1,7 @@
 name: tvos_360_video_player
 description: "A Flutter plugin for 360° / panoramic video playback on tvOS / Apple TV. Built with SceneKit, AVFoundation, and SpriteKit."
 version: 0.0.1
-homepage: https://github.com/shivbo96
+homepage: https://github.com/shivbo96/tvos_360_video_player
 # Owner: Shivam Mishra <mishra.shivam1311@gmail.com>
 
 
